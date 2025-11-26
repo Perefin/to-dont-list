@@ -76,20 +76,45 @@ Think of it as a "not-to-do list" or an anti-todo list that helps you become mor
 
 ## 🚧 Current Phase
 
-This is **Phase 1** of the project. Currently implemented:
+This project is now in **Phase 3**. Currently implemented:
 
 - ✅ Vite + React + TypeScript setup
 - ✅ ESLint + Prettier configuration
 - ✅ Basic component structure
-- ✅ Placeholder UI with sample data
 - ✅ Responsive design
+- ✅ Full CRUD functionality for to-don't items (Phase 2)
+  - Add new to-don't items with title and description
+  - Toggle completion status with checkbox
+  - Delete items
+- ✅ Local storage persistence (Phase 3)
+  - Automatic save to localStorage on every change
+  - Automatic hydration from localStorage on app load
+  - Graceful error handling for corrupted data
+  - Fallback to empty list if localStorage unavailable
+  - Cross-tab synchronization support
+
+### Features
+
+#### Add To-Don'ts
+Create new items with a title (required) and optional description to track things you shouldn't do.
+
+#### Toggle Completion
+Mark items as complete/incomplete using checkboxes. Completed items get a strikethrough effect and green border.
+
+#### Delete Items
+Remove items from your list permanently with the delete button.
+
+#### Persistent Storage
+All changes are automatically saved to your browser's localStorage and survive page refreshes. The app handles edge cases gracefully:
+- Corrupted data recovery
+- localStorage unavailable scenarios
+- JSON parsing errors
 
 ### Upcoming Phases
 
-- **Phase 2**: Full CRUD functionality for to-don't items
-- **Phase 3**: Categories and tagging system
-- **Phase 4**: Analytics and insights
-- **Phase 5**: Data persistence and sharing
+- **Phase 4**: Categories and tagging system
+- **Phase 5**: Analytics and insights
+- **Phase 6**: Data export and sharing
 
 ## 🧰 Tech Stack
 
@@ -98,6 +123,17 @@ This is **Phase 1** of the project. Currently implemented:
 - **Styling**: CSS with custom properties
 - **Code Quality**: ESLint + Prettier
 - **Development**: Hot Module Replacement (HMR)
+- **State Management**: React Hooks (useState, useEffect)
+- **Persistence**: Browser localStorage with custom hook
+
+## 🧪 Testing
+
+Manual testing notes and checklist are available in [TESTING.md](TESTING.md). This includes:
+- CRUD operations testing
+- Persistence verification
+- Error handling scenarios
+- Cross-browser compatibility checks
+- localStorage corruption recovery
 
 ## 🤝 Contributing
 
